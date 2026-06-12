@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HanaAgent - 一个有记忆、有灵魂的私人 AI 助理</title>
+    <meta name="description" content="HanaAgent 是一个更加易用的 AI agent，有记忆，有性格，会主动行动，还能多 Agent 在你的电脑上一同工作。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/HanaAgent-280.png">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="images/HanaAgent-280.png" alt="HanaAgent Logo" class="nav-logo">
+                <span class="nav-title">HanaAgent</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">功能特性</a>
+                <a href="#screenshots">截图展示</a>
+                <a href="#tech-stack">技术栈</a>
+                <a href="#download">下载</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <header class="hero">
+        <div class="hero-banner">
+            <img src="images/banner.jpg" alt="HanaAgent Banner">
+        </div>
+        <div class="hero-content">
+            <img src="images/HanaAgent-280.png" alt="HanaAgent Logo" class="hero-logo fade-in">
+            <h1 class="fade-in">HanaAgent</h1>
+            <p class="hero-tagline fade-in">一个有记忆、有灵魂的私人 AI 助理</p>
+            <p class="hero-description fade-in">
+                更加易用的 AI agent，有记忆，有性格，会主动行动，<br>
+                还能多 Agent 在你的电脑上一同工作。
+            </p>
+            <div class="hero-buttons fade-in">
+                <a href="#download" class="btn btn-primary">立即下载</a>
+                <a href="https://github.com/kunkun65721/Hanako" target="_blank" class="btn btn-secondary">查看源码</a>
+            </div>
+            <div class="hero-badges fade-in">
+                <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License">
+                <img src="https://img.shields.io/badge/platform-Windows-lightgrey.svg" alt="Platform">
+            </div>
+        </div>
+    </header>
+
+    <!-- 项目介绍 -->
+    <section class="intro" id="intro">
+        <div class="container">
+            <h2 class="section-title fade-in">什么是 HanaAgent</h2>
+            <div class="intro-content fade-in">
+                <p>
+                    HanaAgent 是一个更加易用的 AI agent，有记忆，有性格，会主动行动，还能多 Agent 在你的电脑上一同工作。
+                </p>
+                <p>
+                    <strong>作为助手，Ta 是温柔的：</strong>不需要写复杂的配置，不需要理解晦涩的术语。HanaAgent 不只面向 coder，而是为每一个坐在电脑前工作的人设计的助手。
+                </p>
+                <p>
+                    <strong>作为工具，Ta 是强大的：</strong>记住你说过的每一件事，操作你的电脑，浏览网页，搜索信息，读写文件，执行代码，管理日程，还能自主学习新技能。
+                </p>
+                <p>
+                    如果你用过 claude code、codex、Manus 等 CLI 或是图形化的 Agent，你会在 HanaAgent 这里找到熟悉又新奇的感觉。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 功能特性 -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title fade-in">功能特性</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🧠</div>
+                    <h3>记忆系统</h3>
+                    <p>结合主流记忆方案，近期的事情记得非常牢固，长期记忆自然衰减，让对话更连贯自然。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">👤</div>
+                    <h3>人格模板</h3>
+                    <p>不是千篇一律的"AI 助手"。每个 Agent 都有自己的说话方式和行为逻辑，性格独特。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🔧</div>
+                    <h3>强大工具</h3>
+                    <p>读写文件、执行命令、浏览网页、搜索信息、截图、媒体预览，覆盖日常办公场景。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🎯</div>
+                    <h3>SKILLS 支持</h3>
+                    <p>兼容庞大 SKILLS 社区生态，Agent 可以自己编写并学会新技能，有不错的主动性。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">👥</div>
+                    <h3>多 Agent 协作</h3>
+                    <p>创建多个 Agent，各自独立记忆和人格，通过频道群聊协作，互相委派任务。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🖥️</div>
+                    <h3>书桌系统</h3>
+                    <p>每个 Agent 都有自己的书桌，可以放文件、写便签，是你和 Agent 的异步协作空间。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🔒</div>
+                    <h3>安全沙盒</h3>
+                    <p>双层隔离：应用层 PathGuard + 操作系统级沙盒，Agent 权限在你的掌控之中。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🔌</div>
+                    <h3>插件系统</h3>
+                    <p>可扩展插件架构，拖拽安装社区插件，贡献工具、技能、命令、页面等。</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🌐</div>
+                    <h3>多平台接入</h3>
+                    <p>同时接入 Telegram、飞书、QQ、微信，在任何平台和 Agent 对话，远程操作电脑。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 截图展示 -->
+    <section class="screenshots" id="screenshots">
+        <div class="container">
+            <h2 class="section-title fade-in">截图展示</h2>
+            <p class="section-subtitle fade-in">多主题界面，总有一款适合你</p>
+            <div class="screenshot-gallery">
+                <div class="screenshot-tabs fade-in">
+                    <button class="tab-btn active" data-tab="main">主界面</button>
+                    <button class="tab-btn" data-tab="dark">暗色主题</button>
+                    <button class="tab-btn" data-tab="light">亮色主题</button>
+                    <button class="tab-btn" data-tab="sakura">樱花主题</button>
+                </div>
+                <div class="screenshot-display fade-in">
+                    <div class="screenshot-item active" id="tab-main">
+                        <img src="images/screenshot-main.jpg" alt="HanaAgent 主界面">
+                    </div>
+                    <div class="screenshot-item" id="tab-dark">
+                        <img src="images/dark-desktop.png" alt="暗色主题">
+                    </div>
+                    <div class="screenshot-item" id="tab-light">
+                        <img src="images/light-desktop.png" alt="亮色主题">
+                    </div>
+                    <div class="screenshot-item" id="tab-sakura">
+                        <img src="images/sakura-desktop.png" alt="樱花主题">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技术栈 -->
+    <section class="tech-stack" id="tech-stack">
+        <div class="container">
+            <h2 class="section-title fade-in">技术栈</h2>
+            <div class="tech-table-wrapper fade-in">
+                <table class="tech-table">
+                    <thead>
+                        <tr>
+                            <th>层级</th>
+                            <th>技术</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>桌面端</td>
+                            <td>Electron 38</td>
+                        </tr>
+                        <tr>
+                            <td>前端</td>
+                            <td>React 19 + Zustand 5 + CSS Modules</td>
+                        </tr>
+                        <tr>
+                            <td>构建</td>
+                            <td>Vite 7</td>
+                        </tr>
+                        <tr>
+                            <td>服务端</td>
+                            <td>Hono + @hono/node-server</td>
+                        </tr>
+                        <tr>
+                            <td>Agent 运行时</td>
+                            <td>Pi SDK</td>
+                        </tr>
+                        <tr>
+                            <td>数据库</td>
+                            <td>better-sqlite3（WAL 模式）</td>
+                        </tr>
+                        <tr>
+                            <td>测试</td>
+                            <td>Vitest</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 下载区域 -->
+    <section class="download" id="download">
+        <div class="container">
+            <h2 class="section-title fade-in">下载安装</h2>
+            <p class="section-subtitle fade-in">开始使用 HanaAgent</p>
+            <div class="download-grid-single fade-in">
+                <div class="download-card">
+                    <div class="download-icon">🪟</div>
+                    <h3>Windows</h3>
+                    <p>x64</p>
+                    <p class="download-note">首次运行可能需要允许 SmartScreen</p>
+                    <a href="https://gh-proxy.org/https://github.com/liliMozi/openhanako/releases/download/v0.309.2/HanaAgent-0.309.2-Windows-x64.exe" class="btn btn-primary download-btn">下载 .exe</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/HanaAgent-280.png" alt="HanaAgent Logo" class="footer-logo">
+                    <span>HanaAgent</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 图片模态框 -->
+    <div class="modal" id="imageModal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
