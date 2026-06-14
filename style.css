@@ -348,21 +348,22 @@ img {
 .screenshot-tabs {
     display: flex;
     justify-content: center;
-    gap: 12px;
+    gap: 10px;
     margin-bottom: 40px;
     flex-wrap: wrap;
 }
 
 .tab-btn {
-    padding: 10px 24px;
+    padding: 8px 18px;
     border: 2px solid var(--border);
     background: white;
     border-radius: 30px;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: 500;
     color: var(--text-secondary);
     cursor: pointer;
     transition: var(--transition);
+    white-space: nowrap;
 }
 
 .tab-btn:hover {
@@ -401,6 +402,16 @@ img {
 
 .screenshot-item img:hover {
     transform: scale(1.02);
+}
+
+.screenshot-caption {
+    text-align: center;
+    padding: 20px 24px;
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    background: var(--bg-light);
+    border-top: 1px solid var(--border);
 }
 
 @keyframes fadeIn {
@@ -808,12 +819,17 @@ img {
     }
 
     .screenshot-tabs {
-        gap: 8px;
+        gap: 6px;
     }
 
     .tab-btn {
-        padding: 8px 16px;
-        font-size: 0.85rem;
+        padding: 6px 14px;
+        font-size: 0.8rem;
+    }
+
+    .screenshot-caption {
+        padding: 16px;
+        font-size: 0.9rem;
     }
 }
 
