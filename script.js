@@ -2,8 +2,6 @@
 const navbar = document.querySelector('.navbar');
 const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
 const navLinks = document.querySelector('.nav-links');
-const tabBtns = document.querySelectorAll('.tab-btn');
-const screenshotItems = document.querySelectorAll('.screenshot-item');
 const modal = document.getElementById('imageModal');
 const modalImage = document.getElementById('modalImage');
 const modalClose = document.querySelector('.modal-close');
@@ -37,30 +35,6 @@ navLinks.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
         navLinks.classList.remove('active');
         mobileMenuBtn.classList.remove('active');
-    });
-});
-
-// ===== Screenshot Tab Switching =====
-tabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-        // Remove active class from all buttons
-        tabBtns.forEach(b => b.classList.remove('active'));
-        // Add active class to clicked button
-        btn.classList.add('active');
-
-        // Get tab id
-        const tabId = btn.getAttribute('data-tab');
-
-        // Hide all screenshot items
-        screenshotItems.forEach(item => {
-            item.classList.remove('active');
-        });
-
-        // Show selected screenshot
-        const targetItem = document.getElementById(`tab-${tabId}`);
-        if (targetItem) {
-            targetItem.classList.add('active');
-        }
     });
 });
 

@@ -345,52 +345,17 @@ img {
     margin: 0 auto;
 }
 
-.screenshot-tabs {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 40px;
-    flex-wrap: wrap;
-}
-
-.tab-btn {
-    padding: 8px 18px;
-    border: 2px solid var(--border);
-    background: white;
-    border-radius: 30px;
-    font-size: 0.9rem;
-    font-weight: 500;
-    color: var(--text-secondary);
-    cursor: pointer;
-    transition: var(--transition);
-    white-space: nowrap;
-}
-
-.tab-btn:hover {
-    border-color: var(--primary);
-    color: var(--primary-dark);
-}
-
-.tab-btn.active {
-    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-    color: white;
-    border-color: transparent;
-}
-
 .screenshot-display {
-    position: relative;
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: 0 20px 60px var(--shadow-hover);
+    display: flex;
+    flex-direction: column;
 }
 
 .screenshot-item {
-    display: none;
+    margin-bottom: 40px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 10px 30px var(--shadow);
     animation: fadeIn 0.5s ease;
-}
-
-.screenshot-item.active {
-    display: block;
 }
 
 .screenshot-item img {
@@ -816,15 +781,6 @@ img {
 
     .section-title {
         font-size: 1.8rem;
-    }
-
-    .screenshot-tabs {
-        gap: 6px;
-    }
-
-    .tab-btn {
-        padding: 6px 14px;
-        font-size: 0.8rem;
     }
 
     .screenshot-caption {
