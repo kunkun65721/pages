@@ -250,6 +250,24 @@ img {
     color: var(--primary-dark);
 }
 
+.btn-online {
+    background: linear-gradient(135deg, var(--secondary), #5fb5b2);
+    color: white;
+    box-shadow: 0 4px 15px rgba(133, 205, 202, 0.4);
+}
+
+.btn-online:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(133, 205, 202, 0.5);
+}
+
+.hero-online-tip {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
 /* ===== Section Styles ===== */
 .section-title {
     font-size: 2.2rem;
